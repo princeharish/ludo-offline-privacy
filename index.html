@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Ludo Offline (LahariGames)</title>
+  <style>
+    :root {
+      --bg: #f4faf5;
+      --card: #ffffff;
+      --ink: #12261a;
+      --muted: #4b6355;
+      --accent: #2ea44f;
+      --border: #d9eadc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 8px 24px rgba(20, 54, 35, 0.06);
+    }
+    h1 { margin: 0 0 12px; font-size: 1.85rem; color: #143623; }
+    h2 { margin: 28px 0 8px; font-size: 1.15rem; color: #143623; }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0 24px;
+      font-size: 0.94rem;
+    }
+    .meta strong { color: #143623; }
+    code {
+      background: #edf5ef;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Ludo Offline</h1>
+    <div class="meta">
+      <div><strong>Effective Date:</strong> December 31, 2026</div>
+      <div><strong>Developer:</strong> LahariGames</div>
+      <div><strong>App Name:</strong> Ludo Offline</div>
+      <div><strong>Package Name:</strong> <code>com.laharigames.ludooffline</code></div>
+      <div><strong>Contact Email:</strong> <a href="mailto:princeharish113@gmail.com">princeharish113@gmail.com</a></div>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p><strong>Ludo Offline</strong> is an offline-first local board game. Core gameplay works <strong>100% offline</strong> with <strong>zero forced ads</strong>, <strong>zero banner ads</strong>, and <strong>zero popups</strong>.</p>
+
+    <h2>2. Information We Collect</h2>
+    <p><strong>LahariGames does not collect, store on external servers, or sell your personal information.</strong></p>
+    <ul>
+      <li><strong>Offline Gameplay:</strong> All player profile names, match settings, preferred theme/language, Gems balance, unlocked items, and your single saved match are stored locally on your device (<code>SharedPreferences</code>). Uninstalling the app or clearing app storage deletes this local data.</li>
+      <li><strong>Opt-In Rewarded Ads Only (Google AdMob):</strong> The Google Mobile Ads SDK (<code>play-services-ads</code>) is <strong>never initialized</strong> on app launch or during gameplay (and is disabled in v1.0.0 while all themes and pawn styles are unlocked free). When enabled in future updates, it initializes only if you explicitly tap a <strong>&ldquo;Watch Ad&rdquo;</strong> button to earn Gems or unlock optional items. If you choose to watch a rewarded ad while online, Google AdMob may collect standard advertising/device identifiers (such as the Android Advertising ID) and diagnostic data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a>.</li>
+      <li><strong>Optional In-App Purchases (Google Play Billing):</strong> The Google Play Billing library (<code>billing-ktx</code>) is included for optional future Gem packs (disabled in v1.0.0). When enabled, all payment processing is handled strictly by Google Play—LahariGames never receives or stores payment card or banking details.</li>
+      <li><strong>No Accounts or Sign-In:</strong> You do not need to register, sign in, or provide an email address, phone number, or location.</li>
+    </ul>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong><code>VIBRATE</code>:</strong> Used for optional haptic feedback during dice rolls and pawn clashes.</li>
+      <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> Used solely for optional rewarded ads or optional Google Play Billing when enabled and explicitly initiated by the user. Core Ludo gameplay requires no internet connection.</li>
+    </ul>
+
+    <h2>4. Children&rsquo;s Privacy</h2>
+    <p>Because Ludo Offline does not collect any information from anyone, it does not knowingly collect personal data from children under 13 (or the applicable age in your jurisdiction).</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>If a future update ever changes how Ludo Offline handles data or permissions, this Privacy Policy will be updated here before the new version is released.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact:<br />
+      <strong>Email:</strong> <a href="mailto:princeharish113@gmail.com">princeharish113@gmail.com</a>
+    </p>
+
+    <footer>&copy; 2026 LahariGames &middot; Ludo Offline (<code>com.laharigames.ludooffline</code>)</footer>
+  </main>
+</body>
+</html>
