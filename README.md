@@ -1,6 +1,8 @@
-# Ludo Offline — Privacy Policy
+# Ludo Offline — Legal Pages
 
-Public Privacy Policy for **Ludo Offline** by **LahariGames** (`com.laharigames.ludooffline`).
+Public legal pages for **Ludo Offline** by **LahariGames** (`com.laharigames.ludooffline`).
 
-- **Web Page (GitHub Pages):** https://princeharish.github.io/ludo-offline-privacy/
-- **Markdown:** [`PRIVACY_POLICY.md`](./PRIVACY_POLICY.md)
+- **Privacy Policy (Web):** https://princeharish.github.io/ludo-offline-privacy/
+- **Privacy Policy (Markdown):** [`PRIVACY_POLICY.md`](./PRIVACY_POLICY.md)
+- **Terms of Service (Web):** https://princeharish.github.io/ludo-offline-privacy/terms.html
+- **Terms of Service (Markdown):** [`TERMS_OF_SERVICE.md`](./TERMS_OF_SERVICE.md)
